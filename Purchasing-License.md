@@ -3,6 +3,7 @@
 The following features will be unlocked when you buy the license.
 
 - _**Password** protect the database, [learn more](https://github.com/KaustubhPatange/XClipper/wiki/Password-Protect-Database)_
+- _**Sync** data across devices, [learn more](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization)_
 - _Support development_ ❤️
 
 ## Why to Buy?
