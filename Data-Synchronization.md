@@ -15,9 +15,11 @@ These are the steps we are going to follow, if you have any questions check the 
 
 ### Creating your own data storage on Firebase
 
+> Firebase is a suite of tools provided by Google which makes a lot of things smoother, one of them is Real-time database.
+
 > This is where all your clipboard data will be stored by the XClipper.
 
-If you want to know why I don't host my own storage for this service, read this [FAQ](#yhy-i-need-to-create-my-firebase-database) answer.
+If you want to know why I don't host my own storage for this service, read this [FAQ](#why-i-need-to-create-my-firebase-database) answer.
 
 - Go to firebase.google.com & click on "**Go to console**" button on top right of the page _(You might need to sign-in with your Google account)_.
 
@@ -62,6 +64,8 @@ I would recommend writing this information in a notepad file.
 <>
 
 - To get the last credential we need to set up our Android app, this step is a bit complex to explain so you need to watch a video for it (check video description for Client ID). You will get "**App Id**" after completing it.
+
+<>
 
 <a target="_blank" href="https://www.youtube.com/watch?v=Mz0k6C2BIfI">![](https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-5-1.png)</a>
 
@@ -126,3 +130,9 @@ After all, it leads to this [FAQs]() section.
 ## FAQs
 
 ### Q. Why I need to create my firebase database?
+
+TL;DR. The answer is very simple, a lot of time we tend to ignore our clipboard data like what we copy or save. Sometimes we save a private data (like password, etc.) to clipboard without knowing it these clipboard manager saves it & suppose if they are connected to a online database they upload it.
+
+No matter what they say that "they don't sell or spy your data" we can't confirm it because it's their policy. Now imagine you accidently leak your gmail account password through clipboard and that triggers such application to save it to their online storage, they can then do whatever they want without you being aware of! Obviously nobody wants any third party company to know their password.
+
+Since firebase (which is a Google product) offers a free database for everyone then why not use it, you have control over your data and XClipper will provide a bridge between your clipboard data and this storage.
