@@ -1,5 +1,7 @@
 > In this guide we will learn how to synchronize your XClipper data across mobile & desktop app.
 
+> Database is purely based on the Firebase Real-time database storage.
+
 ## Steps
 
 These are the steps we are going to follow, if you have any questions check the [FAQs](#faqs).
