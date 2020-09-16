@@ -1,3 +1,5 @@
+# [Deprecated]
+
 **_To pay using GPay follow this [guide](#using-google-pay)_**
 
 The following features will be unlocked when you buy the license.
