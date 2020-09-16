@@ -63,7 +63,7 @@ I would recommend writing this information in a notepad file.
 
 - To get the last credential we need to set up our Android app, this step is a bit complex to explain so you need to watch a video for it (check video description for Client ID). You will get "**App Id**" after completing it.
 
-[![](https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-5-1.png)](https://www.youtube.com/watch?v=Mz0k6C2BIfI)
+<a target="_blank" href="https://www.youtube.com/watch?v=Mz0k6C2BIfI">![](https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-5-1.png)</a>
 
 ### Setting up the credential in the desktop app
 
@@ -89,9 +89,9 @@ _Note: If you need authentication & want to secure your database even more, chec
 
 ### Enabling required settings for sync
 
-> Here we will turn on the setting that will enable the syncing of clipboard to the database.
+> Here we will turn on the setting that will enable the syncing of the clipboard to the database.
 
-- In XClipper application from system tray, right click > "**Settings**" & enable **Database binding**.
+- In XClipper application from system tray, right-click > "**Settings**" & enable **Database binding**.
 
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-7-1.png" height="400px">
 
