@@ -131,8 +131,8 @@ After all, it leads to this [FAQs]() section.
 
 ### Q. Why I need to create my firebase database?
 
-TL;DR. The answer is very simple, a lot of time we tend to ignore our clipboard data like what we copy or save. Sometimes we save a private data (like password, etc.) to clipboard without knowing it these clipboard manager saves it & suppose if they are connected to a online database they upload it.
+TL;DR. The answer is very simple, a lot of time we tend to ignore our clipboard data like what we copy or save. Sometimes we save private data (like password, etc.) to the clipboard without knowing it these clipboard managers save it & suppose if they are connected to an online database they upload it.
 
-No matter what they say that "they don't sell or spy your data" we can't confirm it because it's their policy. Now imagine you accidently leak your gmail account password through clipboard and that triggers such application to save it to their online storage, they can then do whatever they want without you being aware of! Obviously nobody wants any third party company to know their password.
+No matter what they say that "they don't sell or spy your data" we can't confirm it because it's their policy. Now imagine you accidentally leak your Gmail account password through clipboard and that triggers such application to save it to their online storage, they can then do whatever they want without you being aware of! Obviously nobody wants any third party company to know their password.
 
 Since firebase (which is a Google product) offers a free database for everyone then why not use it, you have control over your data and XClipper will provide a bridge between your clipboard data and this storage.
