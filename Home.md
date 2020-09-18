@@ -4,3 +4,10 @@
   - [Common Usage](https://github.com/KaustubhPatange/XClipper/wiki/Introduction#usage---watch-video)
   - [Key Bindings](https://github.com/KaustubhPatange/XClipper/wiki/Introduction#key-bindings)
 - Getting Started
+- [Synchronize data between devices](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization)
+  - [Creating your own data storage on Firebase](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#creating-your-own-data-storage-on-firebase)
+  - [Get all the required credential for setup](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#get-all-the-required-credential-for-setup)
+  - [Setting up the credential in the desktop app](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#setting-up-the-in-the-desktop-app)
+  - [Enabling required settings for sync](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#enabling-required-settings-for-sync)
+  - [Connecting mobile device to the storage](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#connecting-mobile-device-to-the-storage)
+  - [Testing if clipboard data is syncing](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#testing-if-clipboard-data-is-syncing)
