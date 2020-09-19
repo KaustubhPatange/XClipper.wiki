@@ -11,3 +11,6 @@
   - [Enabling required settings for sync](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#enabling-required-settings-for-sync)
   - [Connecting mobile device to the storage](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#connecting-mobile-device-to-the-storage)
   - [Testing if clipboard data is syncing](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#testing-if-clipboard-data-is-syncing)
+- [Activate License manually, in case of fail](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation)
+  - [Getting your transaction Id](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#getting-your-transaction-id)
+  - [Activating the License](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#activating-the-license)
