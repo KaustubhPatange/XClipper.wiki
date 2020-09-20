@@ -14,3 +14,5 @@
 - [Activate License manually, in case of fail](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation)
   - [Getting your transaction Id](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#getting-your-transaction-id)
   - [Activating the License](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#activating-the-license)
+- [Finding your Unique Id](https://github.com/KaustubhPatange/XClipper/wiki/Finding-your-Unique-Id)
+- [Migrating License to a new PC](https://github.com/KaustubhPatange/XClipper/wiki/Migrating-License)
