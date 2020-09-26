@@ -3,6 +3,7 @@
   - [What XClipper is](https://github.com/KaustubhPatange/XClipper/wiki/Introduction#what-is-xclipper)
   - [Common Usage](https://github.com/KaustubhPatange/XClipper/wiki/Introduction#usage---watch-video)
   - [Key Bindings](https://github.com/KaustubhPatange/XClipper/wiki/Introduction#key-bindings)
+  - [Finding your Unique Id](https://github.com/KaustubhPatange/XClipper/wiki/Finding-your-Unique-Id)
 - Getting Started
 - [Synchronize data between devices](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization)
   - [Creating your own data storage on Firebase](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#creating-your-own-data-storage-on-firebase)
@@ -11,8 +12,8 @@
   - [Enabling required settings for sync](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#enabling-required-settings-for-sync)
   - [Connecting mobile device to the storage](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#connecting-mobile-device-to-the-storage)
   - [Testing if clipboard data is syncing](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization#testing-if-clipboard-data-is-syncing)
+- [Protect your clipboard data with secure database](https://github.com/KaustubhPatange/XClipper/wiki/Using-secure-database)
 - [Activate License manually, in case of fail](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation)
   - [Getting your transaction Id](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#getting-your-transaction-id)
   - [Activating the License](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#activating-the-license)
-- [Finding your Unique Id](https://github.com/KaustubhPatange/XClipper/wiki/Finding-your-Unique-Id)
 - [Migrating License to a new PC](https://github.com/KaustubhPatange/XClipper/wiki/Migrating-License)
