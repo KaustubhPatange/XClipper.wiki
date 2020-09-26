@@ -1,3 +1,10 @@
+## Steps
+
+- [Why to use secure database?](#why-to-use-secure-database)
+- [Migrating database to secure database](#migrating-database-to-secure-database)
+
+### Why to use secure database?
+
 XClipper saves all the clipboard data locally in `%appdata%/XClipper/data.db` which is not at all not encrypted. Even though the online database can be further protected it is also necessary to protect the local database.
 
 **Why?** Well, if you see anyone with this database can read all your saved clipboard data.
@@ -7,10 +14,6 @@ XClipper saves all the clipboard data locally in `%appdata%/XClipper/data.db` wh
 | Before (no secure database)                                                    | After (secure database)                                                       |
 | ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------- |
 | <img src="https://androdevkit.files.wordpress.com/2020/09/protect-before.png"> | <img src="https://androdevkit.files.wordpress.com/2020/09/protect-after.png"> |
-
-## Steps
-
-- [Migrating database to secure database](#migrating-database-to-secure-database)
 
 ### Migrating database to secure database
 
