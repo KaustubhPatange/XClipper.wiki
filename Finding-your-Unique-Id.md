@@ -2,7 +2,7 @@
 
 If somehow your UID changes XClipper will fail to activate license. In such case [read this article](https://github.com/KaustubhPatange/XClipper/wiki/Migrating-License) to migrate your existing license to new UID.
 
-_Note: You cannot have a single license used on multiple desktops, but what you can have is one desktop application & multiple mobile connected devices. Read more about this behavior in the [FAQ]()_.
+_Note: You cannot have a single license to be used on multiple desktop, but what you can have is one desktop application & multiple connected mobile device. Read more about this behavior in the [FAQ]()_.
 
 ## Working through
 
