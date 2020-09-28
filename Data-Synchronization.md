@@ -4,7 +4,7 @@
 
 ## Steps
 
-These are the steps we are going to follow, if you have any questions check the [FAQs](#faqs).
+These are the steps we are going to follow, if you have any questions check the [FAQs](https://github.com/KaustubhPatange/XClipper/wiki/FAQs).
 
 - [Creating your own data storage on Firebase](#creating-your-own-data-storage-on-firebase).
 - [Get all the required credential for setup](#get-all-the-required-credential-for-setup).
@@ -19,11 +19,11 @@ These are the steps we are going to follow, if you have any questions check the 
 
 > This is where all your clipboard data will be stored by the XClipper.
 
-If you want to know why I don't host my own storage for this service, read this [FAQ](#why-i-need-to-create-my-firebase-database) answer.
+If you want to know why I don't host my own storage for this service, read this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-do-i-need-to-create-my-firebase-database) answer.
 
-- Go to firebase.google.com & click on "**Go to console**" button on top right of the page _(You might need to sign-in with your Google account)_.
+- Go to firebase.google.com & click on the "**Go to console**" button on top right of the page _(You might need to sign-in with your Google account)_.
 
-- Click on "**Add**" project, give your project a name & click _continue_.
+- Click on the "**Add**" project, give your project a name & click _continue_.
 
 - There **disable** "Enable Google Analytics" option & proceed to "**Create project**".
 
@@ -41,11 +41,11 @@ If you want to know why I don't host my own storage for this service, read this 
 
 <>
 
-- Now go to "**Rules**", update the text as shown above & then click on "**Publish**" button.
+- Now go to "**Rules**", update the text as shown above & then click on the "**Publish**" button.
 
 ### Get all the required credential for setup
 
-> In these step we will note down some of the credentials that you will need to connect your XClipper desktop application to the database.
+> In these steps we will note down some of the credentials that you will need to connect your XClipper desktop application to the database.
 
 I would recommend writing this information in a notepad file.
 
@@ -63,7 +63,7 @@ I would recommend writing this information in a notepad file.
 
 <>
 
-- To get the last credential we need to set up our Android app, this step is a bit complex to explain so you need to watch a video for it (check video description for Client ID). You will get "**App Id**" after completing it.
+- To get the last credential we need to set up our Android app, this step is a bit complex to explain so you need to watch a video for it (check the video description for Client ID). You will get "**App Id**" after completing it.
 
 <>
 
@@ -103,7 +103,7 @@ _Note: If you need authentication & want to secure your database even more, chec
 
 - That's it now your clipboard item should be added to the database.
 
-_Note: You can also enable **Bind Deletion** option which will delete items from your local storage if deleted from online database._
+_Note: You can also enable **Bind Deletion** option which will delete items from your local storage if deleted from an online database._
 
 _Tip: Hover on each item to see what they do._
 
@@ -122,17 +122,7 @@ In most cases restarting the application solves the problem. But there might be 
 
 This can be used to determine the source of the problem. Is the desktop application not syncing properly or the mobile app not receiving it?
 
-After all, it leads to this [FAQs]() section.
+After all, it leads to this [FAQs](https://github.com/KaustubhPatange/XClipper/wiki/FAQs) section.
 
 - You can check if the online database receives updates or not by going to firebase.google.com selecting your project which we created & going to the real-time database. It should update automatically when changes are made by **XClipper**. If this is not the case create a GitHub issue.
 - If your application is crashed or reported any issues. There is a log file that **XClipper** creates on every new instance located in `%appdata%\XClipper\logs`. You must upload the proper log file if you are reporting an issue.
-
-## FAQs
-
-### Q. Why I need to create my firebase database?
-
-TL;DR. The answer is very simple, a lot of time we tend to ignore our clipboard data like what we copy or save. Sometimes we save private data (like password, etc.) to the clipboard without knowing it these clipboard managers save it & suppose if they are connected to an online database they upload it.
-
-No matter what they say that "they don't sell or spy your data" we can't confirm it because it's their policy. Now imagine you accidentally leak your Gmail account password through clipboard and that triggers such application to save it to their online storage, they can then do whatever they want without you being aware of! Obviously nobody wants any third party company to know their password.
-
-Since firebase (which is a Google product) offers a free database for everyone then why not use it, you have control over your data and XClipper will provide a bridge between your clipboard data and this storage.
