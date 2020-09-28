@@ -17,3 +17,4 @@
   - [Getting your transaction Id](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#getting-your-transaction-id)
   - [Activating the License](https://github.com/KaustubhPatange/XClipper/wiki/Manual-License-Activation#activating-the-license)
 - [Migrating License to a new PC](https://github.com/KaustubhPatange/XClipper/wiki/Migrating-License)
+- [FAQs](https://github.com/KaustubhPatange/XClipper/wiki/FAQs)
