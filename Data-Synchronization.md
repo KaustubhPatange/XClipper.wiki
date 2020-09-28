@@ -1,6 +1,6 @@
-> In this guide we will learn how to synchronize your XClipper data across mobile & desktop app.
+> In this guide we will learn how to synchronize desktop's clipboard data across mobile in XClipper.
 
-> Synchronization is purely based on the Firebase Real-time database storage.
+> Synchronization is purely based on the Firebase's Real-time database storage. Read why XClipper is not using Firestore instead, in this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-not-using-firestore-instead-of-real-time-database).
 
 ## Steps
 
@@ -21,11 +21,11 @@ These are the steps we are going to follow, if you have any questions check the 
 
 If you want to know why I don't host my own storage for this service, read this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-do-i-need-to-create-my-firebase-database) answer.
 
-- Go to firebase.google.com & click on the "**Go to console**" button on top right of the page _(You might need to sign-in with your Google account)_.
+- Go to firebase.google.com & click on "**Go to console**" button from the top right of the page _(You might need to sign-in with your Google account)_.
 
-- Click on the "**Add**" project, give your project a name & click _continue_.
+- Click on the "**Add**" project card, give your project a name & click _continue_.
 
-- There **disable** "Enable Google Analytics" option & proceed to "**Create project**".
+- There, **disable** "Enable Google Analytics" option & proceed to "**Create project**".
 
 - Once done you will see something like a dashboard screen.
 
@@ -47,7 +47,7 @@ If you want to know why I don't host my own storage for this service, read this 
 
 > In these steps we will note down some of the credentials that you will need to connect your XClipper desktop application to the database.
 
-I would recommend writing this information in a notepad file.
+I would recommend writing these information in a notepad file.
 
 - Go to "**Realtime database**" > "**Data**" & note the database location url as shown below.
 
