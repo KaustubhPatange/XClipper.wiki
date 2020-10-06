@@ -24,6 +24,8 @@ Imagine how many times you copy something to your clipboard while working on a P
 This is the main reason I moved to a real-time database!
 
 ### Q. Why does XClipper does not synchronize files & images to the device?
-The answer is pretty straight forward, you can't store files & images onto the clipboard of an Android device.
+The answer is pretty straight forward, you can't store files & images onto the clipboard of an Android device. Just think about it, all Android support is only storing text-related data on the clipboard, unlike a desktop. Even if you select the `Copy Image` button from the Android chrome browser it will set the clipboard as the link of the image, not the actual image bytes.
 
-Just think about it, all Android support is only storing text-related data on the clipboard, unlike a desktop. How can we send and store something which is not defined by Android OS itself? But even though this might be a case there must a way where a user would like to push this data to device directly from desktop in no-time. Well, I'll think if this is possible & will keep you updated.
+How can we send and store something which is not defined by Android OS itself? Also, take an example of copying multiple files in a file manager app. It's still irrelevant because the functionality is app-specific. These file managers store the location of this copy files to their custom buffers & during pasting they just duplicate the files to that location.
+
+What I'm trying to say is all Android clipboard does store text-related data, there can never be a binary data (eg: In Desktop you can store a binary data by pressing `PRTSC` button).
