@@ -40,7 +40,7 @@ service firebase.storage {
 }
 ```
 
-- So above `rules` says that the XClipper has access to files & folders that created within `/XClipper/images` path which can only contain `images` restricting it's size to be less than `5mb`.
+- So above `rules` says that the XClipper has access to files & folders that are created within `/XClipper/images` path which can only contain `images` restricting it's size to be less than `5mb`.
 
 ### Turn on image synchronization
 
