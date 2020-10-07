@@ -29,3 +29,7 @@ The answer is pretty straight forward, you can't store files & images onto the c
 How can we send and store something which is not defined by Android OS itself? Also, take an example of copying multiple files in a file manager app. It's still irrelevant because the functionality is app-specific. These file managers store the location of this copy files to their custom buffers & during pasting they just duplicate the files to that location.
 
 What I'm trying to say is all Android clipboard does store text-related data, there can never be a binary data (eg: In Desktop you can store a binary data by pressing `PRTSC` button).
+
+## Purchase FAQs
+
+### Q. Payment completed but premium does not unlock?
