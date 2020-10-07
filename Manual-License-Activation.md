@@ -30,4 +30,4 @@ If you've used a credit card during payment, you should receive an email with th
 
 - Once it's done, XClipper will be unlocked.
 
-_Note: If it still doesn't unlock try restarting the application. Even that doesn't work you should contact me over my [mail](mailto:developerkp16@gmail.com)_.
+_Note: If it still doesn't unlock try restarting the application. Even that doesn't work you should contact me from the [website](https://kaustubhpatange.github.io/XClipper)_.
