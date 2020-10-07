@@ -33,4 +33,4 @@ What I'm trying to say is all Android clipboard does store text-related data, th
 ## Purchase FAQs
 
 ### Q. Payment completed but premium does not unlock?
-This could happen when your internet connection is slow or there is a problem with my server. Read this [guide](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#purchase-faqs) to solve this issue manually.
+This could happen when your internet connection is slow or there is a problem with my server. Read this [guide](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#purchase-faqs) for solution!
