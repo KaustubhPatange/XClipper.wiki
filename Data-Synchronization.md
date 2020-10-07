@@ -91,7 +91,7 @@ Firebase App Id: 1:1057025207873:android:c7004aea2af70512b220c0
 
 <>
 
-_Note: If you need authentication & want to secure your database even more, check this [guide]()_.
+_Note: If you need authentication & want to secure your database even more, check this [guide](https://github.com/KaustubhPatange/XClipper/wiki/Securing-Database)_.
 
 ### Enabling required settings for sync
 
