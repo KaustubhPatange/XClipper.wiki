@@ -16,7 +16,7 @@ That means whenever you copy something to your clipboard (via _Ctrl + C_ or stan
 
 | Key        | Function                                                |
 | ---------- | ------------------------------------------------------- |
-| Ctrl + ~   | Activate/Deactive XClipper window from anywhere         |
+| Ctrl + `   | Activate/Deactive XClipper window from anywhere         |
 | ↑ ↓        | Navigate through the items                              |
 | Ctrl + Q   | Focus on the search box                                 |
 | Esc        | Deactive XClipper window                                |
