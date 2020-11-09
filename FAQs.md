@@ -1,3 +1,13 @@
+# Table of contents
+
+- [Why PC application is a single source of truth?](#q-why-pc-application-is-a-single-source-of-truth)
+- [Why do I need to create my firebase database?](#q-why-do-i-need-to-create-my-firebase-database)
+- [Why not using Firestore instead of Real-time database?](#q-why-not-using-firestore-instead-of-real-time-database)
+- [Why does XClipper does not synchronize files & images to the device?](#q-why-does-xclipper-does-not-synchronize-files--images-to-the-device)
+- [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
+
+___
+
 ### Q. Why PC application is a single source of truth?
 What does a single source of truth mean? Well, if you say without desktop application there will be no establishment of licensing or connection to the online database i.e synchronization between devices. Why so? It is because of the same fact that there can be multiple Android devices connected to only one PC instance.
 
@@ -29,6 +39,13 @@ The answer is pretty straight forward, you can't store files & images onto the c
 How can we send and store something which is not defined by Android OS itself? Also, take an example of copying multiple files in a file manager app. It's still irrelevant because the functionality is app-specific. These file managers store the location of this copy files to their custom buffers & during pasting they just duplicate the files to that location.
 
 What I'm trying to say is all Android clipboard does store text-related data, there can never be a binary data (eg: In Desktop you can store a binary data by pressing `PRTSC` button).
+
+### Q. Why the website isn't hosted on a custom domain?
+When we create apps or products we usually don't know if they are going to reach a large amount of audience & if they don't we lose money. This doesn't mean I didn't give my 100% while working on this project (I did), but sometimes things don't work out. Surely we shouldn't get demotivated & continue thinking & building new projects.
+
+That's why when my product will reach to many users I'll buy a separate domain from the money I made.
+
+If this is something keeping you from not buying any paid plan or reflecting a feeling like I'm not enough serious about this (which I'm not), that's just wrong Github sub domains are much secure for carrying out payments. Besides they get don't carried out on Github, PayPal's Checkout API does work like magic.
 
 ## Purchase FAQs
 
