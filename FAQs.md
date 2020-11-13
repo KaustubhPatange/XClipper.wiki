@@ -4,6 +4,7 @@
 - [Why do I need to create my firebase database?](#q-why-do-i-need-to-create-my-firebase-database)
 - [Why not using Firestore instead of Real-time database?](#q-why-not-using-firestore-instead-of-real-time-database)
 - [Why does XClipper does not synchronize files & images to the device?](#q-why-does-xclipper-does-not-synchronize-files--images-to-the-device)
+- [Last x actions didn't complete. What to do?](#q-last-x-actions-didnt-complete-what-to-do)
 - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
 
 ___
@@ -46,6 +47,17 @@ When we create apps or products we usually don't know if they are going to reach
 That's why when my product will reach to many users I'll buy a separate domain from the money I made.
 
 If this is something keeping you from not buying any paid plan or reflecting a feeling like I'm not enough serious about this (which I'm not), that's just wrong Github sub domains are much secure for carrying out payments. Besides they get don't carried out on Github, PayPal's Checkout API does work like magic.
+
+### Q. Last x actions didn't complete. What to do?
+So every event you perform through XClipper is a CRUD for Firebase. If like such there are multiple events chaining one to another, XClipper might forget which events are next (& data associated with). To achieve a solution to this problem there are stacks made for Add, Remove & Update events.
+
+XClipper keeps the record of this stack & their success time (if the event has succeeded). For some cases, the stack goes on increasing without poping previous events, why? Because they are not completed due to various reasons. In such case, you should try the following solutions,
+
+- Check if your internet is active.
+- Check if your Firebase database is valid & visible (visit [firebase.google.com](http://firebase.google.com/)).
+- Check the firebase details & credentials are valid especially the token expiry date from `%appdata%\XClipper`.
+- Always check the latest log XClipper writes to from `%appdata%\XClipper\logs`.
+- If any of the above conditions fail to solve your problem. Create an issue & attach your log file.
 
 ## Purchase FAQs
 
