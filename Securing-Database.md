@@ -4,7 +4,7 @@ _This is a paid feature read more about it [here]()._ // TODO: Add a guide and c
 
 > Since security is the first concern you should secure it to your account only!
 
-_Note: There is also an option to encrypt your database called "Encrypt clips in database" under **Firebase Configuration**_.
+_Note: There is an option to encrypt your database called "Encrypt clips in database" under **Firebase Configuration**, if enabled then XClipper will encrypt all the clips which make them unreadable if not viewed from application itself_.
 
 ## Steps
 
