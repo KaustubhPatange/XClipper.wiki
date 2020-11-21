@@ -4,6 +4,8 @@ _This is a paid feature read more about it [here]()._ // TODO: Add a guide and c
 
 > Since security is the first concern you should secure it to your account only!
 
+_Note: There is also an option to encrypt your database called "Encrypt clips in database" under **Firebase Configuration**_.
+
 ## Steps
 
 So we are actually adding an authentication that would require a Google sign-in to perform operations on the database.
