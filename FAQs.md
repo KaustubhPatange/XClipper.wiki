@@ -1,11 +1,14 @@
 # Table of contents
 
-- [Why PC application is a single source of truth?](#q-why-pc-application-is-a-single-source-of-truth)
-- [Why do I need to create my firebase database?](#q-why-do-i-need-to-create-my-firebase-database)
-- [Why not using Firestore instead of Real-time database?](#q-why-not-using-firestore-instead-of-real-time-database)
-- [Why does XClipper does not synchronize files & images to the device?](#q-why-does-xclipper-does-not-synchronize-files--images-to-the-device)
-- [Last x actions didn't complete. What to do?](#q-last-x-actions-didnt-complete-what-to-do)
-- [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
+- **General**
+  - [Why PC application is a single source of truth?](#q-why-pc-application-is-a-single-source-of-truth)
+  - [Why do I need to create my firebase database?](#q-why-do-i-need-to-create-my-firebase-database)
+  - [Why not using Firestore instead of Real-time database?](#q-why-not-using-firestore-instead-of-real-time-database)
+  - [Why does XClipper does not synchronize files & images to the device?](#q-why-does-xclipper-does-not-synchronize-files--images-to-the-device)
+  - [Last x actions didn't complete. What to do?](#q-last-x-actions-didnt-complete-what-to-do)
+  - [Can we sync data between multiple Android devices?](#q-can-we-sync-data-between-multiple-android-devices)
+- **Payments**
+  - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
 
 ___
 
@@ -58,6 +61,11 @@ XClipper keeps the record of this stack & their success time (if the event has s
 - Check the firebase details & credentials are valid especially the token expiry date from `%appdata%\XClipper`.
 - Always check the latest log XClipper writes to from `%appdata%\XClipper\logs`.
 - If any of the above conditions fail to solve your problem. Create an issue & attach your log file.
+
+### Q. Can we sync data between multiple Android devices? 
+If you have this question perhaps you still have a doubt on how XClipper works! As said desktop XClipper application is a [single source of truth](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-pc-application-is-a-single-source-of-truth) with which you can add multiple Android devices. This means PC application is a hub for all these devices & internally they act as a chain of information transfer.
+
+In short, you can! All you've to do is add another device to the database & you are good to go.
 
 ## Purchase FAQs
 
