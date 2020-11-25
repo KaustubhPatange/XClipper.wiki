@@ -1,3 +1,5 @@
+### You must first install [XClipper for Windows](https://kaustubhpatange.github.io/XClipper) in order to continue!
+
 > In this guide we will learn how to synchronize desktop's clipboard data across mobile in XClipper.
 
 > Synchronization is purely based on the Firebase's Real-time database storage. Read why XClipper is not using Firestore instead, in this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-not-using-firestore-instead-of-real-time-database).
@@ -14,6 +16,7 @@ These are the steps we are going to follow, if you have any questions check the 
 - [Enabling required settings for sync](#enabling-required-settings-for-sync).
 - [Connecting mobile device to the storage](#connecting-mobile-device-to-the-storage).
 - [Testing if clipboard data is syncing](#testing-if-clipboard-data-is-syncing).
+- [Synchronization between multiple Android devices.](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-can-we-sync-data-between-multiple-android-devices)
 
 ### Creating your own data storage on Firebase
 
@@ -99,7 +102,7 @@ _Note: If you need authentication & want to secure your database even more, chec
 
 - In XClipper application from system tray, right-click > "**Settings**" & enable **Database binding**.
 
-<img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-7-1.png" height="400px">
+<img src="https://androdevkit.files.wordpress.com/2020/11/sync-10.png" height="400px">
 
 <>
 
