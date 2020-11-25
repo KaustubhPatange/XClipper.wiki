@@ -4,7 +4,7 @@
   - [Why PC application is a single source of truth?](#q-why-pc-application-is-a-single-source-of-truth)
   - [Why do I need to create my firebase database?](#q-why-do-i-need-to-create-my-firebase-database)
   - [Why not using Firestore instead of Real-time database?](#q-why-not-using-firestore-instead-of-real-time-database)
-  - [Why does XClipper does not synchronize files & images to the device?](#q-why-does-xclipper-does-not-synchronize-files--images-to-the-device)
+  - [Why does XClipper does not synchronize files to the device?](#q-why-does-xclipper-does-not-synchronize-files-to-the-device)
   - [Last x actions didn't complete. What to do?](#q-last-x-actions-didnt-complete-what-to-do)
   - [Can we sync data between multiple Android devices?](#q-can-we-sync-data-between-multiple-android-devices)
 - **Payments**
@@ -37,10 +37,10 @@ Imagine how many times you copy something to your clipboard while working on a P
 
 This is the main reason I moved to a real-time database!
 
-### Q. Why does XClipper does not synchronize files & images to the device?
+### Q. Why does XClipper does not synchronize files to the device?
 The answer is pretty straight forward, you can't store files & images onto the clipboard of an Android device. Just think about it, all Android support is only storing text-related data on the clipboard, unlike a desktop. Even if you select the `Copy Image` button from the Android chrome browser it will set the clipboard as the link of the image, not the actual image bytes.
 
-How can we send and store something which is not defined by Android OS itself? Also, take an example of copying multiple files in a file manager app. It's still irrelevant because the functionality is app-specific. These file managers store the location of this copy files to their custom buffers & during pasting they just duplicate the files to that location.
+How can we send and store something which is not defined by Android OS itself? Also, take an example of copying multiple files in a file manager app. It's still irrelevant because the functionality is app-specific. These file managers store the location of these copied files to their buffers & during pasting they just duplicate the files to that location.
 
 What I'm trying to say is all Android clipboard does store text-related data, there can never be a binary data (eg: In Desktop you can store a binary data by pressing `PRTSC` button).
 
@@ -65,7 +65,7 @@ XClipper keeps the record of this stack & their success time (if the event has s
 ### Q. Can we sync data between multiple Android devices? 
 If you have this question perhaps you still have a doubt on how XClipper works! As said desktop XClipper application is a [single source of truth](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-pc-application-is-a-single-source-of-truth) with which you can add multiple Android devices. This means PC application is a hub for all these devices & internally they act as a chain of information transfer.
 
-In short, you can! All you've to do is add another device to the database & you are good to go.
+In short, you can! All you've to do is follow the how-to synchronization guide from [here](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization) & add another device to the database. You are good to go :)
 
 ## Purchase FAQs
 
