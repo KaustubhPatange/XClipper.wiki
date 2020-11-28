@@ -2,7 +2,7 @@
 
 Well **XClipper** is an application which helps you to manage clipboard activities easily.
 
-That means whenever you copy something to your clipboard (via _Ctrl + C_ or standard _Right Click > Copy_) XClipper will save it to the database. So that you can retrieve and use it later.
+?> Whenever you copy something to your clipboard (via <kbd>Ctrl + C</kbd> or standard _Right Click > Copy_) XClipper will save it to the database. So that you can retrieve and use it later.
 
 # Usage
 
@@ -10,9 +10,9 @@ That means whenever you copy something to your clipboard (via _Ctrl + C_ or stan
                                 src="https://www.youtube.com/embed/gC0Ps3A9zfA?autoplay=0" allowfullscreen></iframe>
 
 1. Run XClipper.
-2. Copy something to clipboard by using _Ctrl + C_ or _Right Click > Copy_ (It can be **text** or **files** or **image stream** by using _Print-scr_).
+2. Copy something to clipboard by using <kbd>Ctrl + C</kbd> or _Right Click > Copy_ (It can be **text** or **files** or **image stream** by using <kbd>Print-scr</kbd>).
 3. Go back into your editor for eg: notepad window.
-4. Now press _Ctrl + `_ i.e hold Control and tilde (~) key to display a short window (bottom-right) containing your stored clips. You can also double click the icon in system tray to open XClipper.
+4. Now press <kbd>Ctrl + `</kbd> i.e hold Control and tilde (~) key to display a short window (bottom-right) containing your stored clips. You can also double click the icon in system tray to open XClipper.
 5. Double click or press Enter on the clip to paste it into your editor.
 
 # Key bindings
