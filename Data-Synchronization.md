@@ -102,6 +102,8 @@ Firebase App Id: 1:1057025207873:android:c7004aea2af70512b220c0
 
 - Now in the XClipper application from system tray, right-click > "**Firebase configuration**" & add those value. Click "**Save**" when done.
 
+<>
+
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-6-1.png" height="400px">
 
 <>
