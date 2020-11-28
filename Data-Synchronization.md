@@ -1,10 +1,11 @@
-### You must first install [XClipper for Windows](https://kaustubhpatange.github.io/XClipper) in order to continue!
+# Data synchronization
 
-> In this guide we will learn how to synchronize desktop's clipboard data across mobile in XClipper.
+- You must first install [XClipper for Windows](https://kaustubhpatange.github.io/XClipper) in order to continue!
+- In this guide we will learn how to synchronize desktop's clipboard data across mobile in XClipper.
 
-> Synchronization is purely based on the Firebase's Real-time database storage. Read why XClipper is not using Firestore instead, in this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-not-using-firestore-instead-of-real-time-database).
+?> Synchronization is purely based on the Firebase's Real-time database storage. Read why XClipper is not using Firestore instead, in this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-not-using-firestore-instead-of-real-time-database).
 
-> XClipper currently supports text-related data to be synchronized. To enable image synchronization, read this [guide](https://github.com/KaustubhPatange/XClipper/wiki/Enable-Image-synchronization) after completing the below steps.
+?> XClipper currently supports text-related data to be synchronized. To enable image synchronization, read this [guide](https://github.com/KaustubhPatange/XClipper/wiki/Enable-Image-synchronization) after completing the below steps.
 
 ## Steps
 
@@ -18,11 +19,11 @@ These are the steps we are going to follow, if you have any questions check the 
 - [Testing if clipboard data is syncing](#testing-if-clipboard-data-is-syncing).
 - [Synchronization between multiple Android devices.](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-can-we-sync-data-between-multiple-android-devices)
 
-### Creating your own data storage on Firebase
+## Creating your own data storage on Firebase
 
-> Firebase is a suite of tools provided by Google which makes a lot of things smoother, one of them is Real-time database.
+?> Firebase is a suite of tools provided by Google which makes a lot of things smoother, one of them is Real-time database.
 
-> This is where all your clipboard data will be stored by the XClipper.
+?> This is where all your clipboard data will be stored by the XClipper.
 
 If you want to know why I don't host my own storage for this service, read this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-do-i-need-to-create-my-firebase-database) answer.
 
@@ -33,6 +34,8 @@ If you want to know why I don't host my own storage for this service, read this 
 - There, **disable** "Enable Google Analytics" option & proceed to "**Create project**".
 
 - Once done you will see something like a dashboard screen.
+
+<>
 
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-2.png">
 
@@ -48,13 +51,15 @@ If you want to know why I don't host my own storage for this service, read this 
 
 - Now go to "**Rules**", update the text as shown above & then click on the "**Publish**" button.
 
-### Get all the required credential for setup
+## Get all the required credential for setup
 
-> In these steps we will note down some of the credentials that you will need to connect your XClipper desktop application to the database.
+?> In these steps we will note down some of the credentials that you will need to connect your XClipper desktop application to the database.
 
 I would recommend writing these information in a notepad file.
 
 - Go to "**Realtime database**" > "**Data**" & note the database location url as shown below.
+
+<>
 
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-4.png">
 
@@ -68,15 +73,22 @@ I would recommend writing these information in a notepad file.
 
 <>
 
-- To get the last credential we need to set up our Android app, this step is a bit complex to explain so you need to watch a video for it (check the video description for Client ID). You will get "**App Id**" after completing it.
+- To get the last credential we need to set up our Android app, this step is a bit complex to explain so you need to watch the video given below. You will get "**App Id**" after completing it.
 
 <>
 
-<a target="_blank" href="https://www.youtube.com/watch?v=Mz0k6C2BIfI">![](https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-5-1.png)</a>
+<iframe class="embed-responsive-item"
+                                src="https://www.youtube.com/embed/Mz0k6C2BIfI?autoplay=0" allowfullscreen></iframe>
 
-### Setting up the credential in the desktop app
+**Client ID:**
 
-> In this step we will add the credentials in the XClipper application, I assume you were taking notes of them.
+```
+323700069140-7hj54ukss3072gbr7in9627ti35o3mhs.apps.googleusercontent.com
+```
+
+## Setting up the credential in the desktop app
+
+?> In this step we will add the credentials in the XClipper application, I assume you were taking notes of them.
 
 - At the end, your notepad file should look like this (this may vary from yours).
 
@@ -96,11 +108,13 @@ Firebase App Id: 1:1057025207873:android:c7004aea2af70512b220c0
 
 _Note: If you need authentication & want to secure your database even more, check this [guide](https://github.com/KaustubhPatange/XClipper/wiki/Securing-Database)_.
 
-### Enabling required settings for sync
+## Enabling required settings for sync
 
-> Here we will turn on the setting that will enable the syncing of the clipboard to the database.
+?> Here we will turn on the setting that will enable the syncing of the clipboard to the database.
 
 - In XClipper application from system tray, right-click > "**Settings**" & enable **Database binding**.
+
+<>
 
 <img src="https://androdevkit.files.wordpress.com/2020/11/sync-10.png" height="400px">
 
@@ -112,7 +126,7 @@ _Note: You can also enable **Bind Deletion** option which will delete items from
 
 _Tip: Hover on each item to see what they do._
 
-### Connecting mobile device to the storage
+## Connecting mobile device to the storage
 
 You first need to download the XClipper application on a mobile device.
 
@@ -121,7 +135,7 @@ You first need to download the XClipper application on a mobile device.
 
 - In the app go to "**Settings**" > "**Account**" > "**Connect to database**" & scan the QR code shown in the _Settings_ window of XClipper desktop application.
 
-### Testing if clipboard data is syncing?
+## Testing if clipboard data is syncing?
 
 In most cases restarting the application solves the problem. But there might be a case if this does not work & you want to know if your clipboard data is properly syncing.
 
