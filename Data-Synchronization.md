@@ -7,7 +7,7 @@
 
 ?> XClipper currently supports text-related data to be synchronized. To enable image synchronization, read this [guide](https://github.com/KaustubhPatange/XClipper/wiki/Enable-Image-synchronization) after completing the below steps.
 
-## Steps
+## Steps <!-- {docsify-ignore} -->
 
 These are the steps we are going to follow, if you have any questions check the [FAQs](https://github.com/KaustubhPatange/XClipper/wiki/FAQs).
 
