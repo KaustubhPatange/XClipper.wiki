@@ -4,10 +4,7 @@ Well **XClipper** is an application which helps you to manage clipboard activiti
 
 ?> Whenever you copy something to your clipboard (via <kbd>Ctrl + C</kbd> or standard _Right Click > Copy_) XClipper will save it to the database. So that you can retrieve and use it later.
 
-# Usage
-
-<iframe class="embed-responsive-item"
-                                src="https://www.youtube.com/embed/gC0Ps3A9zfA?autoplay=0" allowfullscreen></iframe>
+<iframe class="embed-responsive-item"  src="https://www.youtube.com/embed/gC0Ps3A9zfA?autoplay=0" ></iframe>
 
 1. Run XClipper.
 2. Copy something to clipboard by using <kbd>Ctrl + C</kbd> or _Right Click > Copy_ (It can be **text** or **files** or **image stream** by using <kbd>Print-scr</kbd>).
