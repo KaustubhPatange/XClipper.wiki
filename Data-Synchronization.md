@@ -21,9 +21,7 @@ These are the steps we are going to follow, if you have any questions check the 
 
 ## Creating your own data storage on Firebase
 
-?> Firebase is a suite of tools provided by Google which makes a lot of things smoother, one of them is Real-time database.
-
-?> This is where all your clipboard data will be stored by the XClipper.
+?> Firebase is a suite of tools provided by Google which makes a lot of things smoother, one of them is Real-time database. This is where all your clipboard data will be stored by the XClipper.
 
 If you want to know why I don't host my own storage for this service, read this [FAQ](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-do-i-need-to-create-my-firebase-database) answer.
 
@@ -35,19 +33,11 @@ If you want to know why I don't host my own storage for this service, read this 
 
 - Once done you will see something like a dashboard screen.
 
-<>
-
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-2.png">
-
-<>
 
 - Here click on "**Realtime Database**" > "**Create database**" > "**Enable**".
 
-<>
-
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-3.png">
-
-<>
 
 - Now go to "**Rules**", update the text as shown above & then click on the "**Publish**" button.
 
@@ -59,23 +49,13 @@ I would recommend writing these information in a notepad file.
 
 - Go to "**Realtime database**" > "**Data**" & note the database location url as shown below.
 
-<>
-
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-4.png">
-
-<>
 
 - Click on "**Gear icon**" > "**Project Settings**" & note down the _Web API Key_ as shown below.
 
-<>
-
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-5.png">
 
-<>
-
 - To get the last credential we need to set up our Android app, this step is a bit complex to explain so you need to watch the video given below. You will get "**App Id**" after completing it.
-
-<>
 
 <iframe class="embed-responsive-item"
                                 src="https://www.youtube.com/embed/Mz0k6C2BIfI?autoplay=0" allowfullscreen></iframe>
@@ -88,7 +68,7 @@ I would recommend writing these information in a notepad file.
 
 ## Setting up the credential in the desktop app
 
-?> In this step we will add the credentials in the XClipper application, I assume you were taking notes of them.
+?> In this step we will add the credentials in the XClipper application. I assume you were taking notes of them.
 
 - At the end, your notepad file should look like this (this may vary from yours).
 
@@ -102,13 +82,9 @@ Firebase App Id: 1:1057025207873:android:c7004aea2af70512b220c0
 
 - Now in the XClipper application from system tray, right-click > "**Firebase configuration**" & add those value. Click "**Save**" when done.
 
-<>
-
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-6-1.png" height="400px">
 
-<>
-
-_Note: If you need authentication & want to secure your database even more, check this [guide](https://github.com/KaustubhPatange/XClipper/wiki/Securing-Database)_.
+?> Note: If you need authentication & want to secure your database even more, check this [guide](https://github.com/KaustubhPatange/XClipper/wiki/Using-secure-database).
 
 ## Enabling required settings for sync
 
@@ -116,15 +92,11 @@ _Note: If you need authentication & want to secure your database even more, chec
 
 - In XClipper application from system tray, right-click > "**Settings**" & enable **Database binding**.
 
-<>
-
 <img src="https://androdevkit.files.wordpress.com/2020/11/sync-10.png" height="400px">
-
-<>
 
 - That's it now your clipboard item should be added to the database.
 
-_Note: You can also enable **Bind Deletion** option which will delete items from your local storage if deleted from an online database._
+?> You can also enable **Bind Deletion** option which will delete items from your local storage if deleted from an online database.
 
 _Tip: Hover on each item to see what they do._
 
