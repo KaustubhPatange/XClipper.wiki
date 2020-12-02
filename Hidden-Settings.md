@@ -9,7 +9,7 @@
 
 The reason why these settings are not directly controlled from the main application is that they are too technical & are cease to exist for only one specific behavior.
 
-Each of these can be modified from XClipper's config.xml located in `%appData%\XClipper\config.xml`
+Each of these can be modified from XClipper's config.xml located in `%appData%\XClipper\config.xml`.
 
 ## List of all settings?
 
