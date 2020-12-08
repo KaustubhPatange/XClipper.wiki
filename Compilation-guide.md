@@ -1,5 +1,7 @@
 # Compilation guide
 
+!> When running the compiled code, the application may crash or may not work as expected.
+
 - Clone the repository with [git](https://git-scm.com/downloads) or the new [CLI](https://github.com/cli/cli) tool.
 
 ```
