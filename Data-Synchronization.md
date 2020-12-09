@@ -79,9 +79,9 @@ I would recommend writing these information in a notepad file.
 ```
 Firebase Endpoint: https://test-project-9e017.firebaseio.com/
 
-Firebase API Key: AIzaSyC05g-9MkJbFhnxE2137MDeTT07wNHncfs
-
 Firebase App Id: 1:1057025207873:android:c7004aea2af70512b220c0
+
+Firebase API Key: AIzaSyC05g-9MkJbFhnxE2137MDeTT07wNHncfs
 ```
 
 - Now in the XClipper application from system tray, right-click > "**Firebase configuration**" & add those value. Click "**Save**" when done.
