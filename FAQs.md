@@ -14,6 +14,7 @@
   - [Why features are not unlimited for premium users?](#q-why-features-are-not-unlimited-for-premium-users)
 - **Payments**
   - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
+  - [Will this license works on all my machines?](#q-will-this-license-works-on-all-my-machines)
 
 ---
 
