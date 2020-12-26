@@ -25,6 +25,14 @@ msbuild XClipper.sln
 
 - Install [Android Studio](https://developer.android.com/studio).
 
+- Create a file at `XClipper.Android/keystore.properties` with the following contents.
+
+```
+keyAlias=_enter_alias_
+keyPassword=_enter_password_
+storePassword=_enter_password_
+```
+
 - Run the following commands.
 
 ```
