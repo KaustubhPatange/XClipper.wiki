@@ -33,6 +33,12 @@ keyPassword=_enter_password_
 storePassword=_enter_password_
 ```
 
+- Add the following property to the `local.properties` file.
+
+```
+server_uri=<server-url>
+```
+
 - Run the following commands.
 
 ```
