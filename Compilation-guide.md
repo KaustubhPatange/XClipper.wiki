@@ -25,18 +25,13 @@ msbuild XClipper.sln
 
 - Install [Android Studio](https://developer.android.com/studio).
 
-- Create a file at `XClipper.Android/keystore.properties` with the following contents.
+- Create a file at `XClipper.Android/.gradle/gradle.properties` with the following contents.
 
 ```
-keyAlias=_enter_alias_
-keyPassword=_enter_password_
-storePassword=_enter_password_
-```
-
-- Add the following property to the `local.properties` file.
-
-```
-server_uri=<server-url>
+keyAlias=<enter_alias>
+keyPassword=<enter_password>
+storePassword=<enter_password>
+server_uri=<server_url>
 ```
 
 - Run the following commands.
