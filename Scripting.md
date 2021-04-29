@@ -42,16 +42,40 @@ This is useful if you need to modify the incoming data maybe format or replace s
 
 - Go to `Settings` > `Scripting` tab. From here you can add/edit or delete copy or paste scripts.
 
+<>
+
 <img src="https://androdevkit.files.wordpress.com/2021/04/scripting-1.png" height="300px">
+
+<>
 
 - The one which are strike throughed (eg: ~New Script~) are disabled & will not be run during the action.
 - Click on Add (➕) button to add a new script.
 
+<>
+
 <img src="https://androdevkit.files.wordpress.com/2021/04/scripting-2.png" height="400px">
+
+<>
 
 - Give it a name, paste the code in the section. You can use [VSCode](https://code.visualstudio.com/download) or [Notepad++](https://notepad-plus-plus.org/downloads/) to write the script in C# & load it from the file.
 - Test the script by clicking the Run (▶️) button to test the script.
 - Once done save it by pressing the **Save** button.
+
+### Monitoring changes
+
+- When opening a file from "Load from file" option, you will get a dialog (shown below).
+
+<>
+
+<img src="https://androdevkit.files.wordpress.com/2021/04/scripting-3.png" width="400px">
+
+<>
+
+- When selected "Yes" the window will start monitoring external file changes. This is useful if you want to use some 3rd party tools like **VSCode** or **Notepad++** to write your scripts.
+
+<>
+
+<iframe class="embed-responsive-item"  src="https://www.youtube.com/embed/v7ggz9WjNjk?autoplay=0" ></iframe>
 
 ## Examples
 
@@ -71,10 +95,11 @@ public bool IgnoreCopy(Clipper clip) {
 }
 ```
 
-- **Remove Trailing whitespaces & empty lines**
+- **Remove Trailing whitespaces & empty lines**.
 
 ```cs
 using System;
+using XClipper;
 
 public bool TrimText(Clipper clip) {
     if (clip.ContentType == ContentType.TEXT) {
@@ -104,10 +129,11 @@ public bool RestrictScreenshotsFromMeet(Clipper clip) {
 }
 ```
 
-- **Avoid storing emails & passwords**. As a professional lazy person I have used almost same password for all my logins to other websites. Most of the time I save the password to my clipboard & pastes it.
+- **Avoid storing emails & passwords.** As a professional lazy person I have used almost same password for all my logins to other websites. Most of the time I save the password to my clipboard & pastes it. This script will not store them in XClipper.
 
 ```cs
 using System;
+using XClipper;
 
 public bool FixPrivacyIssues(Clipper clip) {
     if (clip.ContentType == ContentType.TEXT) {
