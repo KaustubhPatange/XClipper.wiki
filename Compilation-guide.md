@@ -40,3 +40,12 @@ server_uri=<server_url>
 tar -xvzf scripts\gradle.tar.gz
 ./gradlew app:assembleDebug
 ```
+
+### Limitations
+
+Following are some limitation when built from sources.
+
+- Dispatching updates will not work for both Android & Windows application.
+- Synchronization between Windows & Android app will not work.
+- Database encryption/decryption feature will not work.
+- Built-in review & analytics (crash reporting) system will not work.
