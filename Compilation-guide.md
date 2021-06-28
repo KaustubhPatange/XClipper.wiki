@@ -49,4 +49,4 @@ Following are some limitation when built from sources.
 - Synchronization between Windows & Android app will not work.
 - Database encryption/decryption feature will not work.
 - Built-in review & analytics (crash reporting) system will not work.
-- Unexpected crashes.
+- Unexpected crashes anytime when using the app.
