@@ -4,6 +4,8 @@ Well **XClipper** is an application which helps you to manage clipboard activiti
 
 ?> Whenever you copy something to your clipboard (via <kbd>Ctrl + C</kbd> or standard _Right Click > Copy_) XClipper will save it to the database. So that you can retrieve and use it later.
 
+?> The default hotkey for showing XClipper window is <kbd>Ctrl + ~</kbd>.
+
 <iframe class="embed-responsive-item"  src="https://www.youtube.com/embed/gC0Ps3A9zfA?autoplay=0" ></iframe>
 
 1. Run XClipper.
