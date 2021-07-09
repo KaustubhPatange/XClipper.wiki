@@ -12,9 +12,11 @@
   - [Last x actions didn't complete. What to do?](#q-last-x-actions-didnt-complete-what-to-do)
   - [Can we sync data between multiple Android devices?](#q-can-we-sync-data-between-multiple-android-devices)
   - [Why features are not unlimited for premium users?](#q-why-features-are-not-unlimited-for-premium-users)
+  - [Why is the website hosted on Github pages?](#q-why-is-the-website-hosted-on-github-pages)
 - **Payments**
   - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
   - [Will this license works on all my machines?](#q-will-this-license-works-on-all-my-machines)
+  - [Not able to pay or having problems with purchase.](#q-not-able-to-pay-or-having-problems-with-purchase)
 
 ---
 
@@ -88,6 +90,14 @@ Also XClipper is smart enough to sort the data according to the most used clip (
 
 But why not keep it unlimited? Like I said we don't need that much! Also, keeping it unlimited will cause unnecessary delays for XClipper to process it which will cause the functionality to run slow.
 
+### Q. Why is the website hosted on Github pages?
+
+There is nothing wrong hosting website on Github pages. Some people even think that I'm not serious about this project that I should buy a domain and host it there. At some extent you are correct, but the whole point of this project is to create a free and open source application for the users.
+
+See, when I was developing this application I never thought that I would commercialize it & will actually sell some license copies for full version. I created this application because it was fun & there are some features which I want but can't find them in similar applications. Seeing the project being evolved everyday for quite a long time it felt necessary to charge some small amount to really show my hardwork behind this project & also to respect the developer in some sense. That's why I made the application open-source, everything including from app to website is open-sourced on Github where users can see me working on new features, fixing bugs & also can contribute if they want.
+
+Remember, my product is Android & Windows application not the website. Having said this, at some point when the application users will grow, I'll move the website to a separate domain but kindly don't think that I'm not serious about this project. If that would really be the case then I would not have created it in the first place.
+
 ## Purchase FAQs
 
 ### Q. Payment completed but premium does not unlock?
@@ -99,3 +109,9 @@ This could happen when your internet connection is slow or there is a problem wi
 Unfortunately no! It will work on only that machine whose Unique Id you've provided. In case, if you changed your CPU or reinstalled Windows which will result in change of Unique Id, you can migrate your previous license by following [these steps](https://github.com/KaustubhPatange/XClipper/wiki/Migrating-License).
 
 Remember, you can buy a license for one PC & can connect multiple Android devices since they don't require any license to work.
+
+### Q. Not able to pay or having problems with purchase.
+
+Currently I accept payments only on PayPal & that to only from the website. The actual payment process is carried & verified on separate server (only a part of UI is shown in the website).
+
+In case of any problem you should contact me through the website's [contact form](https://kaustubhpatange.github.io/XClipper) or directly send a mail over [xclipper.help@gmail.com](mailto:xclipper.help@gmail.com).
