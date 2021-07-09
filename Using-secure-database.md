@@ -1,6 +1,6 @@
 # Securing database
 
-!> This is a paid feature read more about it [here]().
+!> This is a paid feature read more about it [here](https://kaustubhpatange.github.io/XClipper/).
 
 ?>This will allow you to encrypt your clipboard data locally as well as on remote database.
 
