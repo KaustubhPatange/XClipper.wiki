@@ -4,6 +4,8 @@
 
 ?>This will allow you to encrypt your clipboard data locally as well as on remote database.
 
+?> Why encryption? [Read here](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-to-encrypt-database).
+
 ## Table of contents <!-- {docsify-ignore} -->
 
 - [Local database](#local-database)
@@ -33,7 +35,11 @@ XClipper saves all the clipboard data locally in `%appdata%/XClipper/data.db` wh
 - Open the "**settings**" of the XClipper application from the system tray.
 - Enable the "**Protect database with encryption**" option (as shown below).
 
+<>
+
 <img  src="https://androdevkit.files.wordpress.com/2020/09/2020-09-26-11-18-26.png" height="350px"/>
+
+<>
 
 - You can also set a "**Custom password**" as shown above if you want. Make sure your password has no _spaces_ between them.
 - Once done, proceed to click the "**Apply**" button. XClipper will then migrate your current database with a secure one.
@@ -70,7 +76,11 @@ _Note: If you have an existing database setup, you might get some error but just
 
 - From there, add the required credentials (given below) in their respective field as shown.
 
+<>
+
 <img src="https://androdevkit.files.wordpress.com/2020/10/secure-1-1.png" height="400px"/>
+
+<>
 
 ```
 - Desktop

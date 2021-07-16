@@ -153,4 +153,6 @@ After all, it leads to this [FAQs](https://github.com/KaustubhPatange/XClipper/w
 | Securing data using encryption             | ❌    | ✔️      |
 | Adding authentication (Google sign-in)     | ❌    | ✔️      |
 
+**Why to encrypt database?** Short answer: Since your database is public anyone can connect to your database and can read or make changes to it, [read here](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-to-encrypt-database).
+
 If you want to know why these features are not unlimited for premium users, [read here](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-some-features-are-not-unlimited-for-premium-users).

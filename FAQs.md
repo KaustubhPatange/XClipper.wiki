@@ -13,6 +13,7 @@
   - [Can we sync data between multiple Android devices?](#q-can-we-sync-data-between-multiple-android-devices)
   - [Why features are not unlimited for premium users?](#q-why-features-are-not-unlimited-for-premium-users)
   - [Why is the website hosted on Github pages?](#q-why-is-the-website-hosted-on-github-pages)
+  - [Why to encrypt database?](#q-why-to-encrypt-database)
 - **Payments**
   - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
   - [Will this license works on all my machines?](#q-will-this-license-works-on-all-my-machines)
@@ -97,6 +98,22 @@ There is nothing wrong hosting website on Github pages. Some people even think t
 See, when I was developing this application I never thought that I would commercialize it & will actually sell some license copies for full version. I created this application because it was fun & there are some features which I want but can't find them in similar applications. Seeing the project being evolved everyday for quite a long time it felt necessary to charge some small amount to really show my hardwork behind this project & also to respect the developer in some sense. That's why I made the application open-source, everything including from app to website is open-sourced on Github where users can see me working on new features, fixing bugs & also can contribute if they want.
 
 Remember, my product is Android & Windows application not the website. Having said this, at some point when the application users will grow, I'll move the website to a separate domain but kindly don't think that I'm not serious about this project. If that would really be the case then I would not have created it in the first place.
+
+### Q. Why to encrypt database?
+
+When you create a new database by following **[Data Synchronization](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization)** guide you sort of make it public & when I say public it means anyone with the credentials or even the database endpoint can easily read or modify your data.
+
+**Example:**
+
+- From the guide we have our test endpoint `https://test-project-9e017.firebaseio.com/`.
+- Now just append `json` at the end so it becomes `https://test-project-9e017.firebaseio.com/json`.
+- Open this url in the browser. All your data is visible to user for reading or to make changes.
+
+_Note: The endpoint in this example is a test url & will not work. Try it with with the one you created._
+
+This could be risky in terms of data privacy so we must secure it.
+
+There are many ways you can secure this data, mainly by encryption or to put it behind Google authentication where by logging in with certain gmail will grant access to the data. **[Read more about the process here](https://github.com/KaustubhPatange/XClipper/wiki/Using-secure-database)**.
 
 ## Purchase FAQs
 
