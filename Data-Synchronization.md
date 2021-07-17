@@ -69,7 +69,7 @@ I would recommend writing these information in a notepad file.
 
 <>
 
-[![getting-started](https://kaustubhpatange.github.io/XClipper/XClipper.Web/images/app-id-thumbnail.png)](https://www.youtube.com/watch?v=Mz0k6C2BIfI)
+[![getting-started](https://github.com/KaustubhPatange/XClipper/raw/master/XClipper.Web/images/app-id-thumbnail.png)](https://www.youtube.com/watch?v=Mz0k6C2BIfI)
 
 <>
 
