@@ -8,7 +8,7 @@ Well **XClipper** is an application which helps you to manage clipboard activiti
 
 <>
 
-[![getting-started](../../XClipper.Web/images/intro-thumbnail.png)](https://www.youtube.com/watch?v=gC0Ps3A9zfA)
+[![getting-started](../../../XClipper.Web/images/intro-thumbnail.png)](https://www.youtube.com/watch?v=gC0Ps3A9zfA)
 
 <>
 
