@@ -53,7 +53,11 @@ I would recommend writing these information in a notepad file.
 
 - Go to "**Realtime database**" > "**Data**" & note the database location url as shown below.
 
+<>
+
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-4.png">
+
+<>
 
 - This one is pretty complex to explain with single image so you need to watch the video given below. You will get "**App Id**" after following it.
 
@@ -63,12 +67,19 @@ I would recommend writing these information in a notepad file.
 323700069140-7hj54ukss3072gbr7in9627ti35o3mhs.apps.googleusercontent.com
 ```
 
-<iframe class="embed-responsive-item"
-                                src="https://www.youtube.com/embed/Mz0k6C2BIfI?autoplay=0" allowfullscreen></iframe>
+<>
+
+[![getting-started](/XClipper.Web/images/app-id-thumbnail.png)](https://www.youtube.com/watch?v=Mz0k6C2BIfI)
+
+<>
 
 - Click on "**Gear icon**" > "**Project Settings**" & note down the _Web API Key_ as shown below.
 
+<>
+
 <img src="https://androdevkit.files.wordpress.com/2020/09/xclipper-firebase-5.png">
+
+<>
 
 ## Setting up the credential in the desktop app
 

@@ -6,7 +6,11 @@ Well **XClipper** is an application which helps you to manage clipboard activiti
 
 ?> The default hotkey for showing XClipper window is <kbd>Ctrl + ~</kbd>.
 
-<iframe class="embed-responsive-item"  src="https://www.youtube.com/embed/gC0Ps3A9zfA?autoplay=0" ></iframe>
+<>
+
+[![getting-started](/XClipper.Web/images/intro-thumbnail.png)](https://www.youtube.com/watch?v=gC0Ps3A9zfA)
+
+<>
 
 1. Run XClipper.
 2. Copy something to clipboard by using <kbd>Ctrl + C</kbd> or _Right Click > Copy_ (It can be **text** or **files** or **image stream** by using <kbd>Print-scr</kbd>).
