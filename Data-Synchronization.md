@@ -9,6 +9,12 @@
 
 !> There are some limitation to this feature in free version, [read more](#limitations).
 
+<>
+
+<a target="_blank" href="https://youtu.be/2umPrEtdlEU">![video-guide](https://github.com/KaustubhPatange/XClipper/raw/master/XClipper.Web/images/data-sync-thumbnail.png)</a>
+
+<>
+
 ## Steps <!-- {docsify-ignore} -->
 
 These are the steps we are going to follow, if you have any questions check the [FAQs](https://github.com/KaustubhPatange/XClipper/wiki/FAQs).

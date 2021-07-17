@@ -14,6 +14,7 @@
   - [Why features are not unlimited for premium users?](#q-why-features-are-not-unlimited-for-premium-users)
   - [Why is the website hosted on Github pages?](#q-why-is-the-website-hosted-on-github-pages)
   - [Why to encrypt database?](#q-why-to-encrypt-database)
+  - [Why the data synchronization process is so long? Why don't use Google Drive instead?](#q-why-the-data-synchronization-process-is-so-long-why-dont-use-google-drive-instead)
 - **Payments**
   - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
   - [Will this license works on all my machines?](#q-will-this-license-works-on-all-my-machines)
@@ -106,7 +107,7 @@ When you create a new database by following **[Data Synchronization](https://git
 **Example:**
 
 - From the guide we have our test endpoint `https://test-project-9e017.firebaseio.com/`.
-- Now just append `json` at the end so it becomes `https://test-project-9e017.firebaseio.com/json`.
+- Now just append `users.json` at the end so it becomes `https://test-project-9e017.firebaseio.com/users.json`.
 - Open this url in the browser. All your data is visible to user for reading or to make changes.
 
 _Note: The endpoint in this example is a test url & will not work. Try it with with the one you created._
@@ -114,6 +115,12 @@ _Note: The endpoint in this example is a test url & will not work. Try it with w
 This could be risky in terms of data privacy so we must secure it.
 
 There are many ways you can secure this data, mainly by encryption or to put it behind Google authentication where by logging in with certain gmail will grant access to the data. **[Read more about the process here](https://github.com/KaustubhPatange/XClipper/wiki/Using-secure-database)**.
+
+### Q. Why the data synchronization process is so long? Why don't use Google Drive instead?
+
+The problem with the Google drive or any other similar cloud storage is that. The data stored there is linear & can be only modified altogether. If there is a file I wan't to modify (patch) I've to re-upload the whole file with new changes which is not suitable for clipboard activity as we want the synchronization feature to work quickly & to consume less bandwidth. Firebase on the other hand is good when it comes to deal with such data & also it's free for everyone to an end where you can create as many as project you want.
+
+What I also wanted is the data transparency. It's same like if I hosted a database myself for you to connect then how are you so sure that I'm not selling your data? If you watched the video for the **[Data synchronization](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization)** guide you've seen that when we add a add/edit/delete a data all the changes are visible to you which is what I'm & you should care about i.e data privacy. Only you should be able to access these data &are able to make changes. So to get that security you need to follow these steps but I'm telling you it's worth to give a try.
 
 ## Purchase FAQs
 
