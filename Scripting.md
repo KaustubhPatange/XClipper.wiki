@@ -75,7 +75,7 @@ This is useful if you need to modify the incoming data maybe format or replace s
 
 <>
 
-<iframe class="embed-responsive-item"  src="https://www.youtube.com/embed/v7ggz9WjNjk?autoplay=0" ></iframe>
+<a target="_blank" href="https://youtu.be/v7ggz9WjNjk">![video-guide](https://github.com/KaustubhPatange/XClipper/raw/master/XClipper.Web/images/scripting-thumbnail.png)</a>
 
 ## Examples
 
