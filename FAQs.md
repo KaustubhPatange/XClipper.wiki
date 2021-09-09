@@ -14,8 +14,8 @@
   - [Why features are not unlimited for premium users?](#q-why-features-are-not-unlimited-for-premium-users)
   - [Why is the website hosted on Github pages?](#q-why-is-the-website-hosted-on-github-pages)
   - [Why to encrypt database?](#q-why-to-encrypt-database)
-  - [Why the data synchronization setup process is so long? Why don't use Google Drive instead?](#q-why-the-data-synchronization-process-is-so-long-why-dont-use-google-drive-instead)
-  - [Will you ever support Mac, Linux & IOS platform?](#q-will-you-ever-support-mac-linux-amp-ios-platform)
+  - [Why the data synchronization setup process is so long? Why don't use Google Drive instead?](#q-why-the-data-synchronization-setup-process-is-so-long-why-dont-use-google-drive-instead)
+  - [Will you ever support Mac, Linux or IOS platform?](#q-will-you-ever-support-mac-linux-or-ios-platform)
 - **Payments**
   - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
   - [Will this license works on all my machines?](#q-will-this-license-works-on-all-my-machines)
@@ -123,7 +123,7 @@ The problem with the Google drive or any other similar cloud storage is that. Th
 
 What I also wanted is the data transparency. It's same like if I hosted a database myself for you to connect then how are you so sure that I'm not selling your data? If you watched the video for the **[Data synchronization](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization)** guide you've seen that when we add a add/edit/delete a data all the changes are visible to you which is what I'm & you should care about i.e data privacy. Only you should be able to access these data &are able to make changes. So to get that security you need to follow these steps but I'm telling you it's worth to give a try.
 
-### Q. Will you ever support Mac, Linux & IOS platform?
+### Q. Will you ever support Mac, Linux or IOS platform?
 
 To understand the problem you need to understand how these applications are made. If you have a little bit of development experience/knowledge you'll notice both these apps (Windows & Android) are developed using the platform's native technology for eg: Android has Kotlin & Windows has DotNet. Due to this limitation I cannot share any existing code between other platforms because they don't understand or can't run this technology. So in a sense I'll need to rewrite these application from ground up to support any platform & these will take years. Since my primary work machine is Windows & Android I can support them but for other platforms they are currently out of scope unless anyone wants to contribute and help.
 
