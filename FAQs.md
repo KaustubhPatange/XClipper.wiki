@@ -15,7 +15,7 @@
   - [Why is the website hosted on Github pages?](#q-why-is-the-website-hosted-on-github-pages)
   - [Why to encrypt database?](#q-why-to-encrypt-database)
   - [Why the data synchronization setup process is so long? Why don't use Google Drive instead?](#q-why-the-data-synchronization-process-is-so-long-why-dont-use-google-drive-instead)
-  - [Will you ever support Mac, Linux & IOS platform?](#q-will-you-ever-support-mac-linux--ios-platform)
+  - [Will you ever support Mac, Linux & IOS platform?](#q-will-you-ever-support-mac-linux-amp-ios-platform)
 - **Payments**
   - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
   - [Will this license works on all my machines?](#q-will-this-license-works-on-all-my-machines)
