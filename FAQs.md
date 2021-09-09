@@ -14,7 +14,8 @@
   - [Why features are not unlimited for premium users?](#q-why-features-are-not-unlimited-for-premium-users)
   - [Why is the website hosted on Github pages?](#q-why-is-the-website-hosted-on-github-pages)
   - [Why to encrypt database?](#q-why-to-encrypt-database)
-  - [Why the data synchronization process is so long? Why don't use Google Drive instead?](#q-why-the-data-synchronization-process-is-so-long-why-dont-use-google-drive-instead)
+  - [Why the data synchronization setup process is so long? Why don't use Google Drive instead?](#q-why-the-data-synchronization-process-is-so-long-why-dont-use-google-drive-instead)
+  - [Will you ever support Mac, Linux & IOS platform?](#q-will-you-ever-support-Mac-Linux-&-IOS-platform)
 - **Payments**
   - [Payment completed but premium does not unlock?](#q-payment-completed-but-premium-does-not-unlock)
   - [Will this license works on all my machines?](#q-will-this-license-works-on-all-my-machines)
@@ -116,11 +117,17 @@ This could be risky in terms of data privacy so we must secure it.
 
 There are many ways you can secure this data, mainly by encryption or to put it behind Google authentication where by logging in with certain gmail will grant access to the data. **[Read more about the process here](https://github.com/KaustubhPatange/XClipper/wiki/Using-secure-database)**.
 
-### Q. Why the data synchronization process is so long? Why don't use Google Drive instead?
+### Q. Why the data synchronization setup process is so long? Why don't use Google Drive instead?
 
 The problem with the Google drive or any other similar cloud storage is that. The data stored there is linear & can be only modified altogether. If there is a file I wan't to modify (patch) I've to re-upload the whole file with new changes which is not suitable for clipboard activity as we want the synchronization feature to work quickly & to consume less bandwidth. Firebase on the other hand is good when it comes to deal with such data & also it's free for everyone to an end where you can create as many as project you want.
 
 What I also wanted is the data transparency. It's same like if I hosted a database myself for you to connect then how are you so sure that I'm not selling your data? If you watched the video for the **[Data synchronization](https://github.com/KaustubhPatange/XClipper/wiki/Data-Synchronization)** guide you've seen that when we add a add/edit/delete a data all the changes are visible to you which is what I'm & you should care about i.e data privacy. Only you should be able to access these data &are able to make changes. So to get that security you need to follow these steps but I'm telling you it's worth to give a try.
+
+### Q. Will you ever support Mac, Linux & IOS platform?
+
+To understand the problem you need to understand how these application are made. If you know have a little bit of development experience you'll notice both these apps (Windows & Android) are developed using the platform's native technology for eg: Android has Kotlin & Windows has DotNet. Due to this limitation I cannot share any existing code between other platforms because they don't understand or can't run this technology. So in a sense I'll need to rewrite these application from ground up to support any platform & these will take years. Since my primary work machine is Windows & Android I can support them but for other platforms they are currently out of scope unless anyone wants to contribute and help.
+
+Before you say anything I know there are many cross platform solutions like React/Flutter for Android & Electron, Tauri, etc. for Windows the reason why I don't chose them is because performance. See these cross platform technologies have a perception filter that they are great & can be run anywhere, true about later but not false but "being great". These technologies tend to have performance issues & will use way much more RAM than needed which will eventually suck up your battery (well that's not good). Also, by using native technology I can use new frameworks or APIs the team have built for their specific platform! To get this feature on cross platform solutions might take more time you can imagine as they need to align their APIs with other platforms & since other platforms have different working behavior it might become a pain in the ass to implement. That's the reason why I chose native, great performance, less application size, very less memory/battery consumption & lot of battle tested APIs to use.
 
 ## Purchase FAQs
 
