@@ -128,7 +128,7 @@ You first need to download the XClipper application on a mobile device.
 [<img src="https://camo.githubusercontent.com/f9dc78b44989eb93046dee0cc745b113ae8f9c2c/68747470733a2f2f7777772e62696e672e636f6d2f74683f69643d4f49502e614b56796e464857494546775079454c6b416473775148614353267069643d4170692672733d31" width="170px">
 ](https://play.google.com/store/apps/details?id=com.kpstv.xclipper)
 
-- In the app go to "**Settings**" > "**Account**" > "**Connect to database**" & scan the QR code shown in the _Settings_ window of XClipper desktop application.
+- In the app go to "**Settings**" > "**Synchronization**" > "**Connect to database**" & scan the QR code shown in the _Settings_ window of XClipper desktop application.
 
 ?> Using this above approach you can connect as many device you want.
 
