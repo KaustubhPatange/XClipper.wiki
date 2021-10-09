@@ -4,7 +4,7 @@
 
 - Install ADB tools on your PC for [Windows](https://www.xda-developers.com/install-adb-windows-macos-linux/#adbsetupwindows), [Mac](https://www.xda-developers.com/install-adb-windows-macos-linux/#adbsetupmacos) or [Linux](https://www.xda-developers.com/install-adb-windows-macos-linux/#adbsetuplinux).
 
-- Enable USB Debugging on your Android device, [instructions here](https://developer.android.com/studio/debug/dev-options).]
+- Enable USB Debugging on your Android device, [instructions here](https://developer.android.com/studio/debug/dev-options).
 
 > Note: In addition to **USB Debugging** option, please check if you have any of the following settings in the **Developer Options** & enable it as well.
 >
