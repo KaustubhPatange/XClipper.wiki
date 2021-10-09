@@ -30,7 +30,7 @@ adb -d shell am force-stop com.kpstv.xclipper
 - Allow permissions to display XClipper over other apps:
 
   - Long-tab on app icon & click on the menu "App Info"
-  - FInd setting "Other permissions"
+  - Find setting "Other permissions"
   - Check all of (if available)
     - **Display pop-up windows while running in the background**
     - **DIsplay pop-up window**
