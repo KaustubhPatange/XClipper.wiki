@@ -28,6 +28,7 @@ These are the steps we are going to follow, if you have any questions check the 
 - [Testing if clipboard data is syncing](#testing-if-clipboard-data-is-syncing).
 - [Synchronization between multiple Android devices.](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-can-we-sync-data-between-multiple-android-devices)
 - [Limitations (for free users)](#limitations)
+- [FAQs](#faqs)
 
 ## Creating your own data storage on Firebase
 
@@ -67,6 +68,7 @@ I would recommend writing these information in a notepad file.
 
 - This one is pretty complex to explain with single image so you need to watch the video given below. You will get "**App Id**" after following it.
 
+<section name= "skdk"/>
 **Client ID:**
 
 ```
@@ -173,3 +175,26 @@ After all, it leads to this [FAQs](https://github.com/KaustubhPatange/XClipper/w
 **Why to encrypt database?** Short answer: Since your database is public anyone can connect to your database and can read or make changes to it, [read here](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-to-encrypt-database).
 
 If you want to know why these features are not unlimited for premium users, [read here](https://github.com/KaustubhPatange/XClipper/wiki/FAQs#q-why-some-features-are-not-unlimited-for-premium-users).
+
+## FAQs
+
+### Q. Database not updating / synchronization not working when enabled?
+
+This could be due to various issues. Follow the steps to debug & apply solutions as required.
+
+- Go to [firebase.google.com](firebase.google.com), select the project you've created & go to "Realtime Database" > "Data" > expand users list.
+- Now copy one item in the windows application & see if the data is updated on the website as well (see at [4:41 - 4:55](https://youtu.be/2umPrEtdlEU?t=281) or [5:27 - 5:45](https://youtu.be/2umPrEtdlEU?t=327)).
+- If it updates then there is configuration issue with linking your Android device, so check again. Maybe logout & connect again.
+- If it does not update, then we've an issue.
+
+First is to restart the XClipper windows instance through, Right Click > "Restart" & now check if the copy is updating the app on the website as well.
+
+If this does not work, double check the configuration by following the video guide & see if you missed something in configuration or added some different value to configuration.
+
+If nothing works contact me through [Github issue](https://github.com/KaustubhPatange/XClipper/issues) or through the website's [contact form](https://kaustubhpatange.github.io/XClipper).
+
+### Q. During connecting, signing in Android app does not work when "Authentication" is enabled?
+
+Check if you've added the exact client key in the safelist client section in the Google Authentication tab as mentioned in [Getting all required credentials for setup](#get-all-the-required-credential-for-setup) or watch this section of the video [2:10 - 2:47](https://youtu.be/2umPrEtdlEU?t=130).
+
+Also, in most cases it should display the error message for why the signing in Google account is not working. You can either create a [Github issue](https://github.com/KaustubhPatange/XClipper/issues) or contact me through the website's [contact form](https://kaustubhpatange.github.io/XClipper) with the message.
