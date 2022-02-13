@@ -26,12 +26,16 @@
 - Go to `Rules` tab & change the rules to below.
 
 ```less
+rules_version = '2';
 service firebase.storage {
   match /b/{bucket}/o {
-    match /XClipper/images/{imageId} {
+  	match /XClipper/{allPaths=**} {
     	allow read: if true;
+    }
+    match /XClipper/images/{imageId} {
+        allow read: if true;
         allow delete: if true;
-    	allow write: if request.resource.size < 5 * 1024 * 1024
+        allow write: if request.resource.size < 5 * 1024 * 1024
                    && request.resource.contentType.matches('image/.*');
     }
   }
@@ -39,6 +43,7 @@ service firebase.storage {
 ```
 
 - So above `rules` says that the XClipper has access to files & folders that are created within `/XClipper/images` path which can only contain `images` restricting it's size to be less than `5mb`.
+- Also, we can only read any child files inside `/XClipper` directory. This is needed to get lists of files to support batch delete.
 
 ## Turn on image synchronization
 
