@@ -13,7 +13,7 @@
 > 3. Disable Permission Monitoring
 
 - Connect your Android device to the computer using a USB cable.
-- Run the following commands (one by one) onto your terminal.
+- Run the following commands (one by one) onto your terminal (_Note: You might need to type `./adb` depending upon the terminal you are using_). 
 
 ```
 adb -d shell pm grant com.kpstv.xclipper android.permission.READ_LOGS
@@ -35,7 +35,7 @@ adb -d shell am force-stop com.kpstv.xclipper
     - **Display pop-up windows while running in the background**
     - **DIsplay pop-up window**
 
-- Open XClipper again & see if "Improve Detection" feature is turned on from the Settings.
+- Open XClipper again & see if "Clipboard Service" & "Improve Detection" feature is turned on from the Settings > General.
 
 ### Additional configuration for MIUI devices (optional)
 
