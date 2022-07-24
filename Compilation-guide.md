@@ -34,12 +34,15 @@ storePassword=<enter_password>
 server_uri=<server_url>
 ```
 
-- Run the following commands.
+- Run the following commands from the root folder.
 
 ```
 tar -xvzf scripts\gradle.tar.gz
+cd XClipper.Android
 ./gradlew app:assembleDebug
 ```
+
+- You'll also a need a `google-service.json` file to be present in `app/` folder so make sure to generate that with package names `com.kpstv.xclipper` & `com.kpstv.xclipper.debug` through your Firebase project.
 
 ### Limitations
 
